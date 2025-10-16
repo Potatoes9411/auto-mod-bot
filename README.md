@@ -1,0 +1,2 @@
+# auto-mod-bot
+Cool
