@@ -1,0 +1,43 @@
+<!doctype html>
+<html>
+<head>
+    <meta charset="utf-8" />
+    <title>AutoMod Control Panel</title>
+    <link rel="stylesheet" href="/admin.css" />
+</head>
+<body>
+    <header>
+        <h1>AutoMod Control Panel</h1>
+        <div id="live-status">Connected</div>
+    </header>
+
+    <main>
+        <section id="live-feed">
+        <h2>Live feed</h2>
+        <ul id="feed"></ul>
+    </section>
+
+    <section id="appeals">
+        <h2>Appeals</h2>
+        <ul id="appeals-list"></ul>
+        <div id="dm-relay">
+            <h3>Reply as Bot</h3>
+            <input id="dm-user-id" placeholder="User ID" />
+            <textarea id="dm-content" placeholder="Message..."></textarea>
+            <button id="dm-send">Send DM</button>
+        </div>
+    </section>
+
+    <section id="logs">
+        <h2>User logs</h2>
+        <div class="logs-container">
+            <aside id="user-sidebar"></aside>
+            <div id="user-detail"></div>
+        </div>
+    </section>
+    </main>
+
+    <script src="/socket.io/socket.io.js"></script>
+    <script src="/admin.js"></script>
+</body>
+</html>

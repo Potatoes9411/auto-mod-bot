@@ -1,0 +1,26 @@
+{
+    "name": "discord-automod-bot",
+    "version": "1.0.0",
+    "description": "Discord automoderation bot with GUI control panel for timeouts, bans, and logs",
+    "type": "module",
+    "main": "src/server.js",
+    "scripts": {
+        "start": "node src/server.js",
+        "dev": "node --watch src/server.js"
+    },
+    "dependencies": {
+        "cors": "^2.8.5",
+        "dayjs": "^1.11.18",
+        "discord.js": "^14.23.2",
+        "dotenv": "^16.6.1",
+        "express": "^4.21.2",
+        "fs-extra": "^11.3.2",
+        "socket.io": "^4.8.1"
+    },
+    "engines": {
+        "node": ">=18"
+    },
+    "keywords": [],
+    "author": "",
+    "license": "ISC"
+}
